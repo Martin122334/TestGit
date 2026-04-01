@@ -1,0 +1,29 @@
+[33mcommit 6ea469916862e7ca336bb409417bb0f838b67949[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Martin <martinsosaes@gmail.com>
+Date:   Tue Mar 31 20:53:20 2026 -0500
+
+    style: vinculacion con los estilos y mejoramiento de la estructura
+
+[33mcommit 74745480b414065b0c746a0892ef75c4bed245a6[m
+Author: Martin <martinsosaes@gmail.com>
+Date:   Tue Mar 31 20:51:28 2026 -0500
+
+    feed: Estructura mejorada visualmente
+
+[33mcommit c565834e08ed75f8f9e987503f25d12f19cb7578[m
+Author: Martin <martinsosaes@gmail.com>
+Date:   Tue Mar 31 20:50:35 2026 -0500
+
+    feed: Estilos basicos insertados
+
+[33mcommit 28543fa0b799488f4eff9b72c4b6f678c9c61d07[m
+Author: Martin <martinsosaes@gmail.com>
+Date:   Tue Mar 31 20:44:38 2026 -0500
+
+    feed: Estructura sencilla con cambios en la descripción
+
+[33mcommit f9777f7c449345f965ff8b752f8e12117c15e632[m
+Author: Martin <martinsosaes@gmail.com>
+Date:   Tue Mar 31 20:42:38 2026 -0500
+
+    docs: configurar archivos ignorados y estructura inicial
